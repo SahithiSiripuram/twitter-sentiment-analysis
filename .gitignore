@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (too large for Git)
+Twitter_Data.csv
+*.csv
+
+# macOS
+.DS_Store
+
+# Generated images (optional - uncomment if you don't want to commit them)
+# *.png
+
